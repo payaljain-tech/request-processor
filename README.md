@@ -37,8 +37,8 @@ The system:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/payaljain-tech/request-processor.git
+cd request-processor
 ```
 
 ---
